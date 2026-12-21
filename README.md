@@ -11,7 +11,7 @@ Scenario 1: A new customer walks into the store to rent a movie. You need to cap
 4. Simulate a new rental: Insert a new record into the rental table for this customer, including rental date, inventory_id (assume it's available), and staff_id.
 5. Insert a corresponding payment record into the payment table for this rental, recording the amount and payment date.
 
-Scenario 2: A new film is released and needs to be added to the system.
+Scenario 2: A new film is released and needs to be added to the system. 
 6. Create a temporary table new_film with fields such as title, description, release_year, language_id, rental_duration, rental_rate, length, replacement_cost, and rating.
 7. Insert a record for the new film into new_film table.
 8. Insert the new film into the main film table using the data from new_film.
